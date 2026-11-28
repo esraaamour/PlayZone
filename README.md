@@ -15,6 +15,7 @@ The project focuses on practicing Android development concepts such as Activitie
 ## Features
 
 - **Home Screen:** Displays a collection of games using RecyclerView.
+- **Search:** Search for games from the Home screen.
 - **Game Details:** Shows the selected game's title, category, price, description, and cover image.
 - **Shopping Cart:** Allows users to add games to their cart and view selected items.
 - **Remove Items:** Remove games from the cart by swiping left or right.
@@ -41,12 +42,15 @@ The project focuses on practicing Android development concepts such as Activitie
 - `DetailActivity` – Displays game details and allows users to add games to the cart.
 
 ### Fragments
-- `HomeFragment` – Displays the available games.
+- `HomeFragment` – Displays the available games and handles game search.
 - `CategoriesFragment` – Displays game categories.
 - `CartFragment` – Displays cart items, calculates the total price, and handles item removal.
 
 ### Adapter
 - `GameAdapter` – Binds game data to RecyclerView items and handles game card click events.
+
+### Model
+- `Game` – Represents a game with its title, category, price, description, and cover image.
 
 ### Utility Classes
 - `DummyData` – Provides sample game data and categories.
@@ -67,7 +71,7 @@ Users can:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<username>/<repo-name>.git
+   git clone https://github.com/esraaamour/PlayZone.git
    ```
 2. Open the project in **Android Studio**.
 3. Wait for Gradle to sync.
@@ -81,7 +85,6 @@ Users can:
 
 ## Future Improvements
 
-- Implement game search and filtering.
 - Filter games by category.
 - Add user authentication.
 - Integrate Firebase for storing game and user data.
