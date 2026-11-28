@@ -6,12 +6,6 @@ PlayZone is an Android application developed using Java and Android Studio. It p
 
 The project focuses on practicing Android development concepts such as Activities, Fragments, RecyclerView, Adapters, and managing shared data between different screens.
 
-## Screenshots
-
-| Home | Game Details | Cart |
-|------|--------------|------|
-| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Cart](screenshots/cart.png) |
-
 ## Features
 
 - **Home Screen:** Displays a collection of games using RecyclerView.
